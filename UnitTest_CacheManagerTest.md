@@ -26,3 +26,6 @@ Try to get a value with a key that does not exist
 #####Test_RemoveFromCache()    
 Deletes key/value from Cache    
     
+#####Test_RemoveFromCache_UsingFaltyKeyName()    
+Try to delete from cache with invalid key     
+    
