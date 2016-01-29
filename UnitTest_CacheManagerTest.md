@@ -1,7 +1,3 @@
-#Test   
-   
-##Unit tests   
-    
 
 ####CacheManagerTest   
 #####Test_SetCache_CheckHasValue()   
