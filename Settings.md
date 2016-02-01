@@ -1,6 +1,7 @@
 ##Settings (MVC::Domain::Settings)    
     
 Set or gets configurations from a json file. E.g:   
+    
     var s = new Settings();    
     //sets municipality   
     s.Municipality = "Växjö";   
